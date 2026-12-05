@@ -84,10 +84,5 @@ Three `#define`s near the top of `client.c` control its behavior:
 
 Change a value, recompile, and re-test — no other code changes needed.
 
-## Known pre-existing quirk (not introduced by our changes)
-
-The `gameover` message parsing in `main()` occasionally misreads the final
-cost value (e.g. printing a garbage number instead of -1/0/1) because the
-receive buffer isn't cleared between `recv()` calls. The server-side result
-is always correct regardless; this only affects a client's own printed log
-line. Harmless for grading, but worth knowing if you see it.
+## Note
+file endings switched to CRLF when committed to github, you may need to restore them back to LF
